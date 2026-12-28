@@ -1,22 +1,24 @@
 [package]
-name = "starship"
+name = "sigmaos-starship"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
 description = "SigmaOS component: starship"
-repository = "https://github.com/AaryanSinghChauhan09/starship"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-starship"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "starship_lib"
+name = "sigmaos_starship_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
 [dependencies]
+toml = "0.8"
+libc = "0.2"
 thiserror = "1.0"
 log = "0.4"
 
@@ -30,3 +32,7 @@ default = []
 opt-level = 3
 lto = true
 codegen-units = 1
+
+[[bin]]
+name = "sigmaos-starship"
+path = "src/main.rs"

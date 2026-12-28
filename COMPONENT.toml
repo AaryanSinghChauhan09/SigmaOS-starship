@@ -1,17 +1,17 @@
 [component]
-name = "starship"
+name = "SigmaOS-starship"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS starship component"
+description = "Configurable shell-prompt renderer: module system, starship-compatible format strings, git branch/status, ANSI styling"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-starship", "shell-prompt-renderer"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "19 tests green; clippy -D warnings clean; live-verified against foreign starship.toml"
+next_milestone = "GitHub publication (rate-limit pending)"
