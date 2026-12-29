@@ -1,4 +1,4 @@
-# SigmaOS-starship
+# SigmaOS-SigmaOS-starship
 
 A configurable shell-prompt renderer for SigmaOS — a self-contained,
 dependency-light implementation inspired by the starship prompt.
