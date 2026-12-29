@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-starship
+# STATUS — SigmaOS-starship
 
 ## State
 
