@@ -1,6 +1,7 @@
 ## SigmaOS-starship
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-starship — Development Plan
 - [starship_Wiki](starship_Wiki.md) — SigmaOS-starship Component Wiki
 
 ## Fleet
