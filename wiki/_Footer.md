@@ -1,0 +1,1 @@
+**SigmaOS-starship** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-starship) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-starship/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
